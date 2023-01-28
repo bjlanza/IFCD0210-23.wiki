@@ -1,0 +1,36 @@
+# IDEs - Entornos de desarrollo 👩‍💻 
+## Visual Studio Code 
+[Visual Studio Code](https://code.visualstudio.com/)  
+### Extensiones Code  
+[Paquete Traducir al Español VSCode](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es)
+[Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+## Otros IDEs
+[NotePad++](https://notepad-plus-plus.org/)
+
+# NODEJS
+[NodeJs](https://nodejs.org/es/)
+
+# XAMPP
+[XAMPP](https://www.apachefriends.org/download.html)
+
+# SQL
+## Clientes  
+[DBeaver](https://dbeaver.io/)
+
+# E-Commerce
+[Prestashop](https://www.prestashop.com/es)  
+[Magento](https://magento.com/es)  
+[Shopify](https://www.shopify.es/)  
+
+# Control de Versiones
+## Git  
+[Git](https://git-scm.com/downloads)
+# VM
+## VirtualBox
+[VirtualBox](https://www.virtualbox.org/)  
+# Contenedores  
+## Docker  
+[Docker](https://www.docker.com/get-started/)  
+# Utilidades 🧰   
+## Video 🎥   
+[HandBrake (Codificador Video)](https://handbrake.fr/downloads.php)  
