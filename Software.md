@@ -15,6 +15,7 @@
 
 # SQL
 ## Clientes  
+[Heidi SQL Portable](https://www.heidisql.com/download.php?download=portable-64)
 [DBeaver](https://dbeaver.io/)
 
 # E-Commerce
