@@ -15,8 +15,10 @@
 
 # SQL
 ## Clientes  
-[Heidi SQL Portable](https://www.heidisql.com/download.php?download=portable-64)
-[DBeaver](https://dbeaver.io/)
+[Heidi SQL Portable](https://www.heidisql.com/download.php?download=portable-64)  
+[DBeaver](https://dbeaver.io/)  
+## Diagramas
+https://app.diagrams.net/  
 
 # E-Commerce
 [Prestashop](https://www.prestashop.com/es)  
