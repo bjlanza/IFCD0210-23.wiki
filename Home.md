@@ -3,7 +3,7 @@
 (IFCD0210) DESARROLLO DE APLICACIONES CON TECNOLOGÍAS WEB (RD 1531/2011, de 31 de octubre, modificado por el RD 628/2013, de 2 de agosto)  
 
 ## Datos Importantes  
-|📍  | Impartido en Academia Cervantes - León | 
+|📍  | León | 
 |---|---:|   
 |📆  | 2023 |    
 |🕓  | Horario  |
