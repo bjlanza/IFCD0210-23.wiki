@@ -7,10 +7,10 @@
 ## Otros IDEs
 [NotePad++](https://notepad-plus-plus.org/)
 ## PlayGrounds
-[JSFiddle](https://jsfiddle.net/)
-[CodePen](https://codepen.io/pen/)
-[JsBin](https://jsbin.com/)
-[Plunker](https://plnkr.co/)
+[JSFiddle](https://jsfiddle.net/)  
+[CodePen](https://codepen.io/pen/)  
+[JsBin](https://jsbin.com/)  
+[Plunker](https://plnkr.co/)  
 
 # NODEJS
 [NodeJs](https://nodejs.org/es/)
