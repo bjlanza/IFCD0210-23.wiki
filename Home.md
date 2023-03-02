@@ -5,9 +5,9 @@
 ## Datos Importantes  
 |📍  | Impartido en Academia Cervantes - León | 
 |---|---:|   
-|📆  |Febrero - Septiembre 2023 |    
-|🕓  | Horario Tarde 16-21h |
-|🔗  |[https://bit.ly/WebCervantes](https://bit.ly/WebCervantes) |    
+|📆  | 2023 |    
+|🕓  | Horario  |
+|🔗  | |    
 
 # Información del Certificado  
 ## Documentación Certificado 🎓   
